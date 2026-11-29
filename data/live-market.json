@@ -1,7 +1,7 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-11-29T10:54:58.717Z",
+  "fetchedAt": "2026-11-29T19:06:47.790Z",
   "asOfDate": "2026-11-27",
   "sourceStatus": {
     "399001": {
@@ -25,34 +25,16 @@
       "source": "腾讯 qt.gtimg.cn"
     },
     "market": {
-      "status": "partial",
-      "source": "东方财富 push2 clist 全市场公开行情",
-      "coverage": {
-        "total": 4942,
-        "rawRows": 2500,
-        "uniqueRows": 2500,
-        "usableRows": 2500,
-        "missingRows": 2442,
-        "missingFieldRows": 0,
-        "coverageRatio": 0.5059,
-        "pagination": {
-          "pageSize": 200,
-          "expectedPages": 25,
-          "maxPages": 30,
-          "fetchedPages": 25,
-          "pagesWithErrors": [],
-          "capped": false
-        },
-        "pageErrors": []
-      }
+      "status": "failed",
+      "error": "Error: eastmoney HTTP 502"
     },
     "industry": {
-      "status": "ok",
-      "source": "东方财富公开板块资金"
+      "status": "failed",
+      "error": "Error: eastmoney HTTP 502"
     },
     "concept": {
-      "status": "ok",
-      "source": "东方财富公开板块资金"
+      "status": "failed",
+      "error": "Error: eastmoney HTTP 502"
     }
   },
   "indices": [
@@ -112,223 +94,12 @@
       "source": "腾讯 qt.gtimg.cn"
     }
   ],
-  "market": {
-    "turnoverBillion": 12017.09,
-    "mainFundBillion": 1136.52,
-    "risingCount": 2460,
-    "fallingCount": 37,
-    "limitUpCount": 698,
-    "limitDownCount": 0,
-    "rows": 2500,
-    "total": 4942,
-    "complete": false,
-    "coverage": {
-      "total": 4942,
-      "rawRows": 2500,
-      "uniqueRows": 2500,
-      "usableRows": 2500,
-      "missingRows": 2442,
-      "missingFieldRows": 0,
-      "coverageRatio": 0.5059,
-      "pagination": {
-        "pageSize": 200,
-        "expectedPages": 25,
-        "maxPages": 30,
-        "fetchedPages": 25,
-        "pagesWithErrors": [],
-        "capped": false
-      },
-      "pageErrors": []
-    },
-    "source": "东方财富 push2 clist 全市场公开行情"
-  },
+  "market": null,
   "sectorFlows": {
     "date": "2026-11-27",
-    "industry": [
-      {
-        "code": "BK1201",
-        "name": "电子",
-        "pctChange": 12.48,
-        "mainNetBillion": 461.9,
-        "mainPct": 8.68,
-        "advanceCount": 521,
-        "declineCount": 1
-      },
-      {
-        "code": "BK1036",
-        "name": "半导体",
-        "pctChange": 15,
-        "mainNetBillion": 238.24,
-        "mainPct": 8.55,
-        "advanceCount": 188,
-        "declineCount": 0
-      },
-      {
-        "code": "BK1215",
-        "name": "通信",
-        "pctChange": 10.6,
-        "mainNetBillion": 162.84,
-        "mainPct": 10.12,
-        "advanceCount": 129,
-        "declineCount": 3
-      },
-      {
-        "code": "BK0448",
-        "name": "通信设备",
-        "pctChange": 11.35,
-        "mainNetBillion": 161.64,
-        "mainPct": 11.22,
-        "advanceCount": 94,
-        "declineCount": 0
-      },
-      {
-        "code": "BK0459",
-        "name": "元件",
-        "pctChange": 11.35,
-        "mainNetBillion": 129.27,
-        "mainPct": 11.4,
-        "advanceCount": 67,
-        "declineCount": 0
-      },
-      {
-        "code": "BK1207",
-        "name": "计算机",
-        "pctChange": 11.04,
-        "mainNetBillion": 126,
-        "mainPct": 9.42,
-        "advanceCount": 359,
-        "declineCount": 2
-      },
-      {
-        "code": "BK1591",
-        "name": "通信网络设备及器件",
-        "pctChange": 13.48,
-        "mainNetBillion": 121.91,
-        "mainPct": 11.16,
-        "advanceCount": 38,
-        "declineCount": 0
-      },
-      {
-        "code": "BK1340",
-        "name": "印制电路板",
-        "pctChange": 11.65,
-        "mainNetBillion": 117.87,
-        "mainPct": 11.85,
-        "advanceCount": 48,
-        "declineCount": 0
-      },
-      {
-        "code": "BK1331",
-        "name": "数字芯片设计",
-        "pctChange": 14.32,
-        "mainNetBillion": 103.49,
-        "mainPct": 8.48,
-        "advanceCount": 56,
-        "declineCount": 0
-      },
-      {
-        "code": "BK1205",
-        "name": "机械设备",
-        "pctChange": 8.9,
-        "mainNetBillion": 93.03,
-        "mainPct": 5.9,
-        "advanceCount": 623,
-        "declineCount": 6
-      }
-    ],
-    "concept": [
-      {
-        "code": "BK0596",
-        "name": "融资融券",
-        "pctChange": 7.77,
-        "mainNetBillion": 1010.5,
-        "mainPct": 5.69,
-        "advanceCount": 3744,
-        "declineCount": 142
-      },
-      {
-        "code": "BK1689",
-        "name": "基金减仓",
-        "pctChange": 7.75,
-        "mainNetBillion": 703.46,
-        "mainPct": 6.46,
-        "advanceCount": 1416,
-        "declineCount": 81
-      },
-      {
-        "code": "BK0821",
-        "name": "MSCI中国",
-        "pctChange": 6.41,
-        "mainNetBillion": 687.5,
-        "mainPct": 7.24,
-        "advanceCount": 485,
-        "declineCount": 74
-      },
-      {
-        "code": "BK0804",
-        "name": "深股通",
-        "pctChange": 7.68,
-        "mainNetBillion": 622.1,
-        "mainPct": 6.49,
-        "advanceCount": 1852,
-        "declineCount": 44
-      },
-      {
-        "code": "BK0867",
-        "name": "富时罗素",
-        "pctChange": 5.23,
-        "mainNetBillion": 572.21,
-        "mainPct": 6.3,
-        "advanceCount": 1169,
-        "declineCount": 102
-      },
-      {
-        "code": "BK1663",
-        "name": "大盘股",
-        "pctChange": 5.72,
-        "mainNetBillion": 524.17,
-        "mainPct": 7.23,
-        "advanceCount": 236,
-        "declineCount": 60
-      },
-      {
-        "code": "BK1749",
-        "name": "2026中报预增",
-        "pctChange": 7.71,
-        "mainNetBillion": 461.6,
-        "mainPct": 9.26,
-        "advanceCount": 569,
-        "declineCount": 7
-      },
-      {
-        "code": "BK1713",
-        "name": "科技风格",
-        "pctChange": 12.15,
-        "mainNetBillion": 450.23,
-        "mainPct": 10.55,
-        "advanceCount": 97,
-        "declineCount": 3
-      },
-      {
-        "code": "BK0568",
-        "name": "深成500",
-        "pctChange": 7.01,
-        "mainNetBillion": 447.86,
-        "mainPct": 8.1,
-        "advanceCount": 478,
-        "declineCount": 22
-      },
-      {
-        "code": "BK1650",
-        "name": "通信技术",
-        "pctChange": 10.52,
-        "mainNetBillion": 426.93,
-        "mainPct": 10.71,
-        "advanceCount": 376,
-        "declineCount": 5
-      }
-    ],
-    "source": "东方财富公开板块资金"
+    "industry": [],
+    "concept": [],
+    "source": ""
   },
   "note": "GitHub 公开 Feed 保存公开市场快照；公司查询会在应用运行时按代码在线补抓更新。"
 }
