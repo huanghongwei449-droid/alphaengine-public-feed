@@ -1,8 +1,8 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-11-29T19:06:47.790Z",
-  "asOfDate": "2026-11-27",
+  "fetchedAt": "2026-11-30T01:16:06.405Z",
+  "asOfDate": "2026-11-30",
   "sourceStatus": {
     "399001": {
       "status": "ok",
@@ -26,80 +26,80 @@
     },
     "market": {
       "status": "failed",
-      "error": "Error: eastmoney HTTP 502"
+      "error": "Error: market rows unavailable"
     },
     "industry": {
-      "status": "failed",
-      "error": "Error: eastmoney HTTP 502"
+      "status": "ok",
+      "source": "东方财富公开板块资金"
     },
     "concept": {
-      "status": "failed",
-      "error": "Error: eastmoney HTTP 502"
+      "status": "ok",
+      "source": "东方财富公开板块资金"
     }
   },
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "close": 3606.49,
-      "previousClose": 3476.88,
-      "dailyPct": 3.73,
-      "high": 3610.72,
-      "low": 3467.41,
-      "asOfDate": "2026-11-27",
+      "close": 3606.44,
+      "previousClose": 3606.49,
+      "dailyPct": 0,
+      "high": null,
+      "low": null,
+      "asOfDate": "2026-11-30",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "399001",
       "name": "深证成指",
       "close": 10814.02,
-      "previousClose": 10084.04,
-      "dailyPct": 7.24,
-      "high": 10814.19,
-      "low": 10075.83,
-      "asOfDate": "2026-11-27",
+      "previousClose": 10814.02,
+      "dailyPct": 0,
+      "high": null,
+      "low": null,
+      "asOfDate": "2026-11-30",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "399006",
       "name": "创业板指",
       "close": 2443.96,
-      "previousClose": 2189.82,
-      "dailyPct": 11.61,
-      "high": 2444.6,
-      "low": 2199.23,
-      "asOfDate": "2026-11-27",
+      "previousClose": 2443.96,
+      "dailyPct": 0,
+      "high": null,
+      "low": null,
+      "asOfDate": "2026-11-30",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "000688",
       "name": "科创50",
       "close": 1346.25,
-      "previousClose": 1169.99,
-      "dailyPct": 15.07,
-      "high": 1347.62,
-      "low": 1174.13,
-      "asOfDate": "2026-11-27",
+      "previousClose": 1346.25,
+      "dailyPct": 0,
+      "high": null,
+      "low": null,
+      "asOfDate": "2026-11-30",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "close": 4063.06,
-      "previousClose": 3900.55,
-      "dailyPct": 4.17,
-      "high": 4067.01,
-      "low": 3883.8,
-      "asOfDate": "2026-11-27",
+      "close": 4062.65,
+      "previousClose": 4063.06,
+      "dailyPct": -0.01,
+      "high": null,
+      "low": null,
+      "asOfDate": "2026-11-30",
       "source": "腾讯 qt.gtimg.cn"
     }
   ],
   "market": null,
   "sectorFlows": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "industry": [],
     "concept": [],
-    "source": ""
+    "source": "东方财富公开板块资金"
   },
   "note": "GitHub 公开 Feed 保存公开市场快照；公司查询会在应用运行时按代码在线补抓更新。"
 }
