@@ -1,7 +1,7 @@
 {
   "schemaVersion": "alphaengine-public-feed-v1",
   "publicSafe": true,
-  "generatedAt": "2026-12-05T04:45:14.445Z",
+  "generatedAt": "2026-12-05T13:50:36.708Z",
   "sourceSnapshot": "2026-08-20T09:51:13.504Z",
   "asOfDate": "2026-12-04",
   "topics": 7,
@@ -116,7 +116,7 @@
     {
       "path": "data/live-market.json",
       "bytes": 7985,
-      "sha256": "947261eb43f1e1447903ab89aee51fff7c94006e6d3b213003e3de31fc5bcde8"
+      "sha256": "083e894ce29bb3f78f2244a9a7dcd8a1be7157d577f62da09de70c69874c24aa"
     }
   ]
 }
