@@ -1,8 +1,8 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-12-14T21:43:07.006Z",
-  "asOfDate": "2026-12-14",
+  "fetchedAt": "2026-12-15T15:46:35.495Z",
+  "asOfDate": "2026-12-15",
   "sourceStatus": {
     "399001": {
       "status": "ok",
@@ -28,22 +28,64 @@
       "status": "partial",
       "source": "东方财富 push2 clist 全市场公开行情",
       "coverage": {
-        "total": 4943,
-        "rawRows": 2500,
-        "uniqueRows": 2500,
-        "usableRows": 2159,
-        "missingRows": 2784,
-        "missingFieldRows": 341,
-        "coverageRatio": 0.4368,
+        "total": 4944,
+        "rawRows": 1700,
+        "uniqueRows": 1700,
+        "usableRows": 1475,
+        "missingRows": 3469,
+        "missingFieldRows": 225,
+        "coverageRatio": 0.2983,
         "pagination": {
           "pageSize": 200,
           "expectedPages": 25,
           "maxPages": 30,
-          "fetchedPages": 25,
-          "pagesWithErrors": [],
+          "fetchedPages": 17,
+          "pagesWithErrors": [
+            8,
+            10,
+            16,
+            17,
+            20,
+            23,
+            24,
+            25
+          ],
           "capped": false
         },
-        "pageErrors": []
+        "pageErrors": [
+          {
+            "page": 8,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 10,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 16,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 17,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 20,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 23,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 24,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 25,
+            "error": "Error: eastmoney HTTP 502"
+          }
+        ]
       }
     },
     "industry": {
@@ -59,273 +101,315 @@
     {
       "code": "000001",
       "name": "上证指数",
-      "close": 3632.59,
-      "previousClose": 3629.1,
-      "dailyPct": 0.1,
-      "high": 3648.41,
-      "low": 3622.7,
-      "asOfDate": "2026-12-14",
+      "close": 3627.56,
+      "previousClose": 3632.59,
+      "dailyPct": -0.14,
+      "high": 3642.43,
+      "low": 3615.52,
+      "asOfDate": "2026-12-15",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "close": 10748.88,
-      "previousClose": 10684.36,
-      "dailyPct": 0.6,
-      "high": 10859.45,
-      "low": 10681.53,
-      "asOfDate": "2026-12-14",
+      "close": 10771.87,
+      "previousClose": 10748.88,
+      "dailyPct": 0.21,
+      "high": 10816.48,
+      "low": 10637.37,
+      "asOfDate": "2026-12-15",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "close": 2322.64,
-      "previousClose": 2316.96,
-      "dailyPct": 0.25,
-      "high": 2352.91,
-      "low": 2303.17,
-      "asOfDate": "2026-12-14",
+      "close": 2329.16,
+      "previousClose": 2322.64,
+      "dailyPct": 0.28,
+      "high": 2339.42,
+      "low": 2289.03,
+      "asOfDate": "2026-12-15",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "000688",
       "name": "科创50",
-      "close": 1333.12,
-      "previousClose": 1347.97,
-      "dailyPct": -1.1,
-      "high": 1355.63,
-      "low": 1317.94,
-      "asOfDate": "2026-12-14",
+      "close": 1343.8,
+      "previousClose": 1333.12,
+      "dailyPct": 0.8,
+      "high": 1355.27,
+      "low": 1316.9,
+      "asOfDate": "2026-12-15",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "close": 3998.25,
-      "previousClose": 3989.75,
-      "dailyPct": 0.21,
-      "high": 4021.09,
-      "low": 3986.73,
-      "asOfDate": "2026-12-14",
+      "close": 3991.33,
+      "previousClose": 3998.25,
+      "dailyPct": -0.17,
+      "high": 4002.57,
+      "low": 3976.16,
+      "asOfDate": "2026-12-15",
       "source": "腾讯 qt.gtimg.cn"
     }
   ],
   "market": {
-    "turnoverBillion": 6037.35,
-    "mainFundBillion": 349.31,
-    "risingCount": 1809,
-    "fallingCount": 313,
-    "limitUpCount": 60,
+    "turnoverBillion": 4227.7,
+    "mainFundBillion": 262.8,
+    "risingCount": 820,
+    "fallingCount": 610,
+    "limitUpCount": 50,
     "limitDownCount": 1,
-    "rows": 2159,
-    "total": 4943,
+    "rows": 1475,
+    "total": 4944,
     "complete": false,
     "coverage": {
-      "total": 4943,
-      "rawRows": 2500,
-      "uniqueRows": 2500,
-      "usableRows": 2159,
-      "missingRows": 2784,
-      "missingFieldRows": 341,
-      "coverageRatio": 0.4368,
+      "total": 4944,
+      "rawRows": 1700,
+      "uniqueRows": 1700,
+      "usableRows": 1475,
+      "missingRows": 3469,
+      "missingFieldRows": 225,
+      "coverageRatio": 0.2983,
       "pagination": {
         "pageSize": 200,
         "expectedPages": 25,
         "maxPages": 30,
-        "fetchedPages": 25,
-        "pagesWithErrors": [],
+        "fetchedPages": 17,
+        "pagesWithErrors": [
+          8,
+          10,
+          16,
+          17,
+          20,
+          23,
+          24,
+          25
+        ],
         "capped": false
       },
-      "pageErrors": []
+      "pageErrors": [
+        {
+          "page": 8,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 10,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 16,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 17,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 20,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 23,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 24,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 25,
+          "error": "Error: eastmoney HTTP 502"
+        }
+      ]
     },
     "source": "东方财富 push2 clist 全市场公开行情"
   },
   "sectorFlows": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "industry": [
       {
-        "code": "BK1211",
-        "name": "汽车",
-        "pctChange": 1.62,
-        "mainNetBillion": 35.3,
-        "mainPct": 5.02,
-        "advanceCount": 266,
-        "declineCount": 57
+        "code": "BK1036",
+        "name": "半导体",
+        "pctChange": 1.82,
+        "mainNetBillion": 43.25,
+        "mainPct": 2.51,
+        "advanceCount": 157,
+        "declineCount": 29
       },
       {
-        "code": "BK1200",
-        "name": "电力设备",
-        "pctChange": 1.47,
-        "mainNetBillion": 28.91,
-        "mainPct": 2.84,
-        "advanceCount": 337,
-        "declineCount": 71
-      },
-      {
-        "code": "BK0481",
-        "name": "汽车零部件",
-        "pctChange": 1.57,
-        "mainNetBillion": 19.19,
-        "mainPct": 3.73,
-        "advanceCount": 222,
-        "declineCount": 48
-      },
-      {
-        "code": "BK0457",
-        "name": "电网设备",
-        "pctChange": 2.67,
-        "mainNetBillion": 15.46,
-        "mainPct": 4.58,
-        "advanceCount": 128,
-        "declineCount": 11
-      },
-      {
-        "code": "BK1205",
-        "name": "机械设备",
-        "pctChange": 0.92,
-        "mainNetBillion": 14.8,
-        "mainPct": 1.25,
-        "advanceCount": 443,
-        "declineCount": 167
-      },
-      {
-        "code": "BK1215",
-        "name": "通信",
-        "pctChange": 0.22,
-        "mainNetBillion": 14.6,
-        "mainPct": 1.57,
-        "advanceCount": 66,
-        "declineCount": 71
-      },
-      {
-        "code": "BK1262",
-        "name": "乘用车",
-        "pctChange": 3.84,
-        "mainNetBillion": 14.29,
-        "mainPct": 14.69,
-        "advanceCount": 9,
-        "declineCount": 0
+        "code": "BK1201",
+        "name": "电子",
+        "pctChange": 0.75,
+        "mainNetBillion": 29.91,
+        "mainPct": 1.03,
+        "advanceCount": 331,
+        "declineCount": 174
       },
       {
         "code": "BK1591",
         "name": "通信网络设备及器件",
-        "pctChange": 0.58,
-        "mainNetBillion": 13.1,
-        "mainPct": 2.49,
-        "advanceCount": 23,
-        "declineCount": 16
+        "pctChange": -0.1,
+        "mainNetBillion": 22.48,
+        "mainPct": 3.93,
+        "advanceCount": 19,
+        "declineCount": 20
       },
       {
-        "code": "BK0545",
-        "name": "通用设备",
-        "pctChange": 0.97,
-        "mainNetBillion": 12.61,
-        "mainPct": 2.45,
-        "advanceCount": 184,
-        "declineCount": 68
+        "code": "BK0448",
+        "name": "通信设备",
+        "pctChange": -0.43,
+        "mainNetBillion": 20.38,
+        "mainPct": 2.55,
+        "advanceCount": 45,
+        "declineCount": 50
       },
       {
-        "code": "BK1526",
-        "name": "底盘与发动机系统",
-        "pctChange": 1.78,
-        "mainNetBillion": 11.91,
-        "mainPct": 4.39,
-        "advanceCount": 94,
-        "declineCount": 16
+        "code": "BK1215",
+        "name": "通信",
+        "pctChange": -0.7,
+        "mainNetBillion": 19.83,
+        "mainPct": 2.16,
+        "advanceCount": 53,
+        "declineCount": 81
+      },
+      {
+        "code": "BK1326",
+        "name": "半导体设备",
+        "pctChange": 3.87,
+        "mainNetBillion": 17.61,
+        "mainPct": 4.38,
+        "advanceCount": 25,
+        "declineCount": 0
+      },
+      {
+        "code": "BK1211",
+        "name": "汽车",
+        "pctChange": 0.98,
+        "mainNetBillion": 15.32,
+        "mainPct": 2.18,
+        "advanceCount": 204,
+        "declineCount": 115
+      },
+      {
+        "code": "BK0481",
+        "name": "汽车零部件",
+        "pctChange": 1,
+        "mainNetBillion": 11.98,
+        "mainPct": 2.26,
+        "advanceCount": 181,
+        "declineCount": 88
+      },
+      {
+        "code": "BK1237",
+        "name": "自动化设备",
+        "pctChange": 1.89,
+        "mainNetBillion": 10.09,
+        "mainPct": 3.13,
+        "advanceCount": 77,
+        "declineCount": 20
+      },
+      {
+        "code": "BK1331",
+        "name": "数字芯片设计",
+        "pctChange": 1.22,
+        "mainNetBillion": 9.05,
+        "mainPct": 1.49,
+        "advanceCount": 43,
+        "declineCount": 13
       }
     ],
     "concept": [
       {
-        "code": "BK0900",
-        "name": "新能源车",
-        "pctChange": 1.3,
-        "mainNetBillion": 58.78,
-        "mainPct": 2.68,
-        "advanceCount": 564,
-        "declineCount": 154
-      },
-      {
-        "code": "BK1090",
-        "name": "机器人概念",
-        "pctChange": 1.11,
-        "mainNetBillion": 42.5,
-        "mainPct": 1.5,
-        "advanceCount": 610,
-        "declineCount": 225
-      },
-      {
-        "code": "BK0989",
-        "name": "储能概念",
-        "pctChange": 1.46,
-        "mainNetBillion": 40.1,
-        "mainPct": 2.7,
-        "advanceCount": 385,
-        "declineCount": 111
-      },
-      {
-        "code": "BK0588",
-        "name": "光伏概念",
-        "pctChange": 1.28,
-        "mainNetBillion": 31.58,
-        "mainPct": 2.38,
-        "advanceCount": 376,
-        "declineCount": 111
-      },
-      {
-        "code": "BK0743",
-        "name": "深证100R",
-        "pctChange": 0.69,
-        "mainNetBillion": 31.37,
-        "mainPct": 2.14,
-        "advanceCount": 71,
-        "declineCount": 28
+        "code": "BK1713",
+        "name": "科技风格",
+        "pctChange": 0.83,
+        "mainNetBillion": 46.32,
+        "mainPct": 2.19,
+        "advanceCount": 66,
+        "declineCount": 32
       },
       {
         "code": "BK1184",
         "name": "人形机器人",
-        "pctChange": 1.29,
-        "mainNetBillion": 29.6,
-        "mainPct": 1.95,
-        "advanceCount": 250,
-        "declineCount": 95
-      },
-      {
-        "code": "BK0493",
-        "name": "新能源",
-        "pctChange": 1.57,
-        "mainNetBillion": 27.31,
-        "mainPct": 3.57,
-        "advanceCount": 180,
-        "declineCount": 36
-      },
-      {
-        "code": "BK1710",
-        "name": "先进制造风格",
-        "pctChange": 1.01,
-        "mainNetBillion": 27.11,
+        "pctChange": 1.46,
+        "mainNetBillion": 42.34,
         "mainPct": 2.62,
-        "advanceCount": 67,
-        "declineCount": 33
+        "advanceCount": 265,
+        "declineCount": 82
       },
       {
-        "code": "BK1673",
-        "name": "破增发价股",
-        "pctChange": 0.84,
-        "mainNetBillion": 25.39,
-        "mainPct": 1.05,
-        "advanceCount": 737,
-        "declineCount": 262
+        "code": "BK1059",
+        "name": "百元股",
+        "pctChange": 1.62,
+        "mainNetBillion": 40.64,
+        "mainPct": 1.7,
+        "advanceCount": 107,
+        "declineCount": 40
       },
       {
-        "code": "BK1155",
-        "name": "小米汽车",
-        "pctChange": 1.48,
-        "mainNetBillion": 24.51,
-        "mainPct": 4.51,
-        "advanceCount": 104,
-        "declineCount": 28
+        "code": "BK0917",
+        "name": "半导体概念",
+        "pctChange": 0.94,
+        "mainNetBillion": 35.23,
+        "mainPct": 1.22,
+        "advanceCount": 376,
+        "declineCount": 179
+      },
+      {
+        "code": "BK0536",
+        "name": "基金重仓",
+        "pctChange": 1.21,
+        "mainNetBillion": 34.02,
+        "mainPct": 1.82,
+        "advanceCount": 101,
+        "declineCount": 52
+      },
+      {
+        "code": "BK1665",
+        "name": "大盘成长",
+        "pctChange": 0.41,
+        "mainNetBillion": 33.94,
+        "mainPct": 1.54,
+        "advanceCount": 57,
+        "declineCount": 61
+      },
+      {
+        "code": "BK1137",
+        "name": "存储芯片",
+        "pctChange": 1.42,
+        "mainNetBillion": 27.7,
+        "mainPct": 1.99,
+        "advanceCount": 103,
+        "declineCount": 44
+      },
+      {
+        "code": "BK1101",
+        "name": "先进封装",
+        "pctChange": 1.52,
+        "mainNetBillion": 27.48,
+        "mainPct": 2.71,
+        "advanceCount": 94,
+        "declineCount": 22
+      },
+      {
+        "code": "BK1090",
+        "name": "机器人概念",
+        "pctChange": 0.63,
+        "mainNetBillion": 21.69,
+        "mainPct": 0.79,
+        "advanceCount": 498,
+        "declineCount": 337
+      },
+      {
+        "code": "BK1686",
+        "name": "保险新进",
+        "pctChange": 0.71,
+        "mainNetBillion": 20.97,
+        "mainPct": 2.69,
+        "advanceCount": 70,
+        "declineCount": 45
       }
     ],
     "source": "东方财富公开板块资金"
