@@ -1,7 +1,7 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-12-19T17:20:05.997Z",
+  "fetchedAt": "2026-12-19T20:20:52.681Z",
   "asOfDate": "2026-12-18",
   "sourceStatus": {
     "399001": {
@@ -41,12 +41,12 @@
           "maxPages": 30,
           "fetchedPages": 10,
           "pagesWithErrors": [
-            9,
-            10,
+            6,
+            7,
+            11,
             12,
-            14,
+            13,
             15,
-            16,
             17,
             18,
             19,
@@ -61,11 +61,15 @@
         },
         "pageErrors": [
           {
-            "page": 9,
+            "page": 6,
             "error": "Error: eastmoney HTTP 502"
           },
           {
-            "page": 10,
+            "page": 7,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 11,
             "error": "Error: eastmoney HTTP 502"
           },
           {
@@ -73,15 +77,11 @@
             "error": "Error: eastmoney HTTP 502"
           },
           {
-            "page": 14,
+            "page": 13,
             "error": "Error: eastmoney HTTP 502"
           },
           {
             "page": 15,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
-            "page": 16,
             "error": "Error: eastmoney HTTP 502"
           },
           {
@@ -190,12 +190,12 @@
     }
   ],
   "market": {
-    "turnoverBillion": 3136.01,
-    "mainFundBillion": 213.45,
-    "risingCount": 625,
-    "fallingCount": 335,
-    "limitUpCount": 53,
-    "limitDownCount": 3,
+    "turnoverBillion": 2965.83,
+    "mainFundBillion": 206.5,
+    "risingCount": 583,
+    "fallingCount": 376,
+    "limitUpCount": 49,
+    "limitDownCount": 2,
     "rows": 1000,
     "total": 4944,
     "complete": false,
@@ -213,12 +213,12 @@
         "maxPages": 30,
         "fetchedPages": 10,
         "pagesWithErrors": [
-          9,
-          10,
+          6,
+          7,
+          11,
           12,
-          14,
+          13,
           15,
-          16,
           17,
           18,
           19,
@@ -233,11 +233,15 @@
       },
       "pageErrors": [
         {
-          "page": 9,
+          "page": 6,
           "error": "Error: eastmoney HTTP 502"
         },
         {
-          "page": 10,
+          "page": 7,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 11,
           "error": "Error: eastmoney HTTP 502"
         },
         {
@@ -245,15 +249,11 @@
           "error": "Error: eastmoney HTTP 502"
         },
         {
-          "page": 14,
+          "page": 13,
           "error": "Error: eastmoney HTTP 502"
         },
         {
           "page": 15,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
-          "page": 16,
           "error": "Error: eastmoney HTTP 502"
         },
         {
