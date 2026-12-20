@@ -1,7 +1,7 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-12-20T07:53:30.950Z",
+  "fetchedAt": "2026-12-20T14:20:07.430Z",
   "asOfDate": "2026-12-18",
   "sourceStatus": {
     "399001": {
@@ -41,7 +41,7 @@
           "maxPages": 30,
           "fetchedPages": 17,
           "pagesWithErrors": [
-            8,
+            9,
             18,
             19,
             21,
@@ -54,7 +54,7 @@
         },
         "pageErrors": [
           {
-            "page": 8,
+            "page": 9,
             "error": "Error: eastmoney HTTP 502"
           },
           {
@@ -155,12 +155,12 @@
     }
   ],
   "market": {
-    "turnoverBillion": 3474.89,
-    "mainFundBillion": 219.05,
-    "risingCount": 858,
-    "fallingCount": 659,
+    "turnoverBillion": 3502.79,
+    "mainFundBillion": 219.78,
+    "risingCount": 851,
+    "fallingCount": 666,
     "limitUpCount": 53,
-    "limitDownCount": 2,
+    "limitDownCount": 3,
     "rows": 1604,
     "total": 4944,
     "complete": false,
@@ -178,7 +178,7 @@
         "maxPages": 30,
         "fetchedPages": 17,
         "pagesWithErrors": [
-          8,
+          9,
           18,
           19,
           21,
@@ -191,7 +191,7 @@
       },
       "pageErrors": [
         {
-          "page": 8,
+          "page": 9,
           "error": "Error: eastmoney HTTP 502"
         },
         {
