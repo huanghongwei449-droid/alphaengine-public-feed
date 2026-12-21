@@ -1,7 +1,7 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-12-21T07:06:42.566Z",
+  "fetchedAt": "2026-12-21T16:48:19.473Z",
   "asOfDate": "2026-12-21",
   "sourceStatus": {
     "399001": {
@@ -29,30 +29,23 @@
       "source": "东方财富 push2 clist 全市场公开行情",
       "coverage": {
         "total": 4944,
-        "rawRows": 300,
-        "uniqueRows": 300,
-        "usableRows": 300,
-        "missingRows": 4644,
+        "rawRows": 1000,
+        "uniqueRows": 1000,
+        "usableRows": 1000,
+        "missingRows": 3944,
         "missingFieldRows": 0,
-        "coverageRatio": 0.0607,
+        "coverageRatio": 0.2023,
         "pagination": {
           "pageSize": 200,
           "expectedPages": 25,
           "maxPages": 30,
-          "fetchedPages": 3,
+          "fetchedPages": 10,
           "pagesWithErrors": [
-            2,
-            3,
-            4,
-            5,
             6,
-            7,
             8,
             9,
-            10,
             11,
             12,
-            14,
             15,
             16,
             18,
@@ -68,27 +61,7 @@
         },
         "pageErrors": [
           {
-            "page": 2,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
-            "page": 3,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
-            "page": 4,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
-            "page": 5,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
             "page": 6,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
-            "page": 7,
             "error": "Error: eastmoney HTTP 502"
           },
           {
@@ -100,19 +73,11 @@
             "error": "Error: eastmoney HTTP 502"
           },
           {
-            "page": 10,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
             "page": 11,
             "error": "Error: eastmoney HTTP 502"
           },
           {
             "page": 12,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
-            "page": 14,
             "error": "Error: eastmoney HTTP 502"
           },
           {
@@ -163,8 +128,8 @@
       "source": "东方财富公开板块资金"
     },
     "concept": {
-      "status": "failed",
-      "error": "Error: eastmoney HTTP 502"
+      "status": "ok",
+      "source": "东方财富公开板块资金"
     }
   },
   "indices": [
@@ -225,41 +190,34 @@
     }
   ],
   "market": {
-    "turnoverBillion": 2049.01,
-    "mainFundBillion": 249.53,
-    "risingCount": 276,
-    "fallingCount": 19,
-    "limitUpCount": 43,
+    "turnoverBillion": 5056.71,
+    "mainFundBillion": 440.55,
+    "risingCount": 916,
+    "fallingCount": 72,
+    "limitUpCount": 101,
     "limitDownCount": 0,
-    "rows": 300,
+    "rows": 1000,
     "total": 4944,
     "complete": false,
     "coverage": {
       "total": 4944,
-      "rawRows": 300,
-      "uniqueRows": 300,
-      "usableRows": 300,
-      "missingRows": 4644,
+      "rawRows": 1000,
+      "uniqueRows": 1000,
+      "usableRows": 1000,
+      "missingRows": 3944,
       "missingFieldRows": 0,
-      "coverageRatio": 0.0607,
+      "coverageRatio": 0.2023,
       "pagination": {
         "pageSize": 200,
         "expectedPages": 25,
         "maxPages": 30,
-        "fetchedPages": 3,
+        "fetchedPages": 10,
         "pagesWithErrors": [
-          2,
-          3,
-          4,
-          5,
           6,
-          7,
           8,
           9,
-          10,
           11,
           12,
-          14,
           15,
           16,
           18,
@@ -275,27 +233,7 @@
       },
       "pageErrors": [
         {
-          "page": 2,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
-          "page": 3,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
-          "page": 4,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
-          "page": 5,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
           "page": 6,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
-          "page": 7,
           "error": "Error: eastmoney HTTP 502"
         },
         {
@@ -307,19 +245,11 @@
           "error": "Error: eastmoney HTTP 502"
         },
         {
-          "page": 10,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
           "page": 11,
           "error": "Error: eastmoney HTTP 502"
         },
         {
           "page": 12,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
-          "page": 14,
           "error": "Error: eastmoney HTTP 502"
         },
         {
@@ -460,7 +390,98 @@
         "declineCount": 2
       }
     ],
-    "concept": [],
+    "concept": [
+      {
+        "code": "BK0596",
+        "name": "融资融券",
+        "pctChange": 2.11,
+        "mainNetBillion": 199.98,
+        "mainPct": 1.69,
+        "advanceCount": 3229,
+        "declineCount": 603
+      },
+      {
+        "code": "BK0804",
+        "name": "深股通",
+        "pctChange": 2.25,
+        "mainNetBillion": 186.03,
+        "mainPct": 2.84,
+        "advanceCount": 1530,
+        "declineCount": 246
+      },
+      {
+        "code": "BK0867",
+        "name": "富时罗素",
+        "pctChange": 1.55,
+        "mainNetBillion": 149.09,
+        "mainPct": 2.54,
+        "advanceCount": 937,
+        "declineCount": 298
+      },
+      {
+        "code": "BK0854",
+        "name": "华为概念",
+        "pctChange": 3.31,
+        "mainNetBillion": 142.59,
+        "mainPct": 4.49,
+        "advanceCount": 612,
+        "declineCount": 59
+      },
+      {
+        "code": "BK0800",
+        "name": "人工智能",
+        "pctChange": 3.75,
+        "mainNetBillion": 135.16,
+        "mainPct": 4.42,
+        "advanceCount": 713,
+        "declineCount": 46
+      },
+      {
+        "code": "BK0568",
+        "name": "深成500",
+        "pctChange": 1.6,
+        "mainNetBillion": 109.58,
+        "mainPct": 3.13,
+        "advanceCount": 373,
+        "declineCount": 118
+      },
+      {
+        "code": "BK1090",
+        "name": "机器人概念",
+        "pctChange": 2.73,
+        "mainNetBillion": 103.35,
+        "mainPct": 3.57,
+        "advanceCount": 785,
+        "declineCount": 71
+      },
+      {
+        "code": "BK1629",
+        "name": "AI应用",
+        "pctChange": 4.85,
+        "mainNetBillion": 101.55,
+        "mainPct": 7.74,
+        "advanceCount": 299,
+        "declineCount": 12
+      },
+      {
+        "code": "BK1673",
+        "name": "破增发价股",
+        "pctChange": 2.18,
+        "mainNetBillion": 100.19,
+        "mainPct": 4.45,
+        "advanceCount": 915,
+        "declineCount": 104
+      },
+      {
+        "code": "BK0634",
+        "name": "大数据",
+        "pctChange": 4.67,
+        "mainNetBillion": 96.43,
+        "mainPct": 6.83,
+        "advanceCount": 279,
+        "declineCount": 13
+      }
+    ],
     "source": "东方财富公开板块资金"
   },
   "note": "GitHub 公开 Feed 保存公开市场快照；公司查询会在应用运行时按代码在线补抓更新。"
