@@ -1,8 +1,8 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-12-21T23:16:58.052Z",
-  "asOfDate": "2026-12-21",
+  "fetchedAt": "2026-12-22T03:57:29.938Z",
+  "asOfDate": "2026-12-22",
   "sourceStatus": {
     "399001": {
       "status": "ok",
@@ -25,81 +25,310 @@
       "source": "腾讯 qt.gtimg.cn"
     },
     "market": {
-      "status": "failed",
-      "error": "Error: eastmoney HTTP 502"
+      "status": "partial",
+      "source": "东方财富 push2 clist 全市场公开行情",
+      "coverage": {
+        "total": 4945,
+        "rawRows": 2500,
+        "uniqueRows": 2500,
+        "usableRows": 2153,
+        "missingRows": 2792,
+        "missingFieldRows": 347,
+        "coverageRatio": 0.4354,
+        "pagination": {
+          "pageSize": 200,
+          "expectedPages": 25,
+          "maxPages": 30,
+          "fetchedPages": 25,
+          "pagesWithErrors": [],
+          "capped": false
+        },
+        "pageErrors": []
+      }
     },
     "industry": {
-      "status": "failed",
-      "error": "Error: eastmoney HTTP 502"
+      "status": "ok",
+      "source": "东方财富公开板块资金"
     },
     "concept": {
-      "status": "failed",
-      "error": "Error: eastmoney HTTP 502"
+      "status": "ok",
+      "source": "东方财富公开板块资金"
     }
   },
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "close": 3624.26,
-      "previousClose": 3619.74,
-      "dailyPct": 0.12,
-      "high": 3635.61,
-      "low": 3613.73,
-      "asOfDate": "2026-12-21",
+      "close": 3607.21,
+      "previousClose": 3624.26,
+      "dailyPct": -0.47,
+      "high": 3627.82,
+      "low": 3604.3,
+      "asOfDate": "2026-12-22",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "close": 10833.03,
-      "previousClose": 10722.55,
-      "dailyPct": 1.03,
-      "high": 10880.44,
-      "low": 10740.12,
-      "asOfDate": "2026-12-21",
+      "close": 10702.73,
+      "previousClose": 10833.03,
+      "dailyPct": -1.2,
+      "high": 10871.72,
+      "low": 10684.87,
+      "asOfDate": "2026-12-22",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "close": 2365.32,
-      "previousClose": 2338.39,
-      "dailyPct": 1.15,
-      "high": 2383.01,
-      "low": 2343.66,
-      "asOfDate": "2026-12-21",
+      "close": 2320.79,
+      "previousClose": 2365.32,
+      "dailyPct": -1.88,
+      "high": 2380.04,
+      "low": 2314.8,
+      "asOfDate": "2026-12-22",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "000688",
       "name": "科创50",
-      "close": 1329.98,
-      "previousClose": 1343.9,
-      "dailyPct": -1.04,
-      "high": 1348.73,
-      "low": 1329.88,
-      "asOfDate": "2026-12-21",
+      "close": 1305.61,
+      "previousClose": 1329.98,
+      "dailyPct": -1.83,
+      "high": 1334.82,
+      "low": 1303.73,
+      "asOfDate": "2026-12-22",
       "source": "腾讯 qt.gtimg.cn"
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "close": 3987.46,
-      "previousClose": 3990.7,
-      "dailyPct": -0.08,
-      "high": 4007.47,
-      "low": 3984.25,
-      "asOfDate": "2026-12-21",
+      "close": 3968.23,
+      "previousClose": 3987.46,
+      "dailyPct": -0.48,
+      "high": 3992.63,
+      "low": 3963.65,
+      "asOfDate": "2026-12-22",
       "source": "腾讯 qt.gtimg.cn"
     }
   ],
-  "market": null,
+  "market": {
+    "turnoverBillion": 2462.62,
+    "mainFundBillion": 152.95,
+    "risingCount": 780,
+    "fallingCount": 1284,
+    "limitUpCount": 32,
+    "limitDownCount": 1,
+    "rows": 2153,
+    "total": 4945,
+    "complete": false,
+    "coverage": {
+      "total": 4945,
+      "rawRows": 2500,
+      "uniqueRows": 2500,
+      "usableRows": 2153,
+      "missingRows": 2792,
+      "missingFieldRows": 347,
+      "coverageRatio": 0.4354,
+      "pagination": {
+        "pageSize": 200,
+        "expectedPages": 25,
+        "maxPages": 30,
+        "fetchedPages": 25,
+        "pagesWithErrors": [],
+        "capped": false
+      },
+      "pageErrors": []
+    },
+    "source": "东方财富 push2 clist 全市场公开行情"
+  },
   "sectorFlows": {
-    "date": "2026-12-21",
-    "industry": [],
-    "concept": [],
-    "source": ""
+    "date": "2026-12-22",
+    "industry": [
+      {
+        "code": "BK0438",
+        "name": "食品饮料",
+        "pctChange": 0.78,
+        "mainNetBillion": 4.43,
+        "mainPct": 2.37,
+        "advanceCount": 87,
+        "declineCount": 45
+      },
+      {
+        "code": "BK1396",
+        "name": "金属制品",
+        "pctChange": 0.28,
+        "mainNetBillion": 3.79,
+        "mainPct": 2.6,
+        "advanceCount": 28,
+        "declineCount": 46
+      },
+      {
+        "code": "BK1307",
+        "name": "电机Ⅲ",
+        "pctChange": -0.08,
+        "mainNetBillion": 3.47,
+        "mainPct": 4.99,
+        "advanceCount": 11,
+        "declineCount": 13
+      },
+      {
+        "code": "BK1030",
+        "name": "电机Ⅱ",
+        "pctChange": -0.08,
+        "mainNetBillion": 3.47,
+        "mainPct": 4.99,
+        "advanceCount": 11,
+        "declineCount": 13
+      },
+      {
+        "code": "BK1033",
+        "name": "电池",
+        "pctChange": 0.07,
+        "mainNetBillion": 3.07,
+        "mainPct": 1.28,
+        "advanceCount": 33,
+        "declineCount": 69
+      },
+      {
+        "code": "BK0481",
+        "name": "汽车零部件",
+        "pctChange": -0.09,
+        "mainNetBillion": 3.02,
+        "mainPct": 0.77,
+        "advanceCount": 103,
+        "declineCount": 167
+      },
+      {
+        "code": "BK1027",
+        "name": "小金属",
+        "pctChange": -0.3,
+        "mainNetBillion": 2.98,
+        "mainPct": 2.85,
+        "advanceCount": 9,
+        "declineCount": 18
+      },
+      {
+        "code": "BK1609",
+        "name": "城商行Ⅲ",
+        "pctChange": 0.24,
+        "mainNetBillion": 2.91,
+        "mainPct": 8.2,
+        "advanceCount": 9,
+        "declineCount": 7
+      },
+      {
+        "code": "BK1283",
+        "name": "银行",
+        "pctChange": 0.27,
+        "mainNetBillion": 2.88,
+        "mainPct": 2.11,
+        "advanceCount": 26,
+        "declineCount": 14
+      },
+      {
+        "code": "BK0475",
+        "name": "银行Ⅱ",
+        "pctChange": 0.27,
+        "mainNetBillion": 2.88,
+        "mainPct": 2.11,
+        "advanceCount": 26,
+        "declineCount": 14
+      }
+    ],
+    "concept": [
+      {
+        "code": "BK1100",
+        "name": "减速器",
+        "pctChange": 0.99,
+        "mainNetBillion": 12.68,
+        "mainPct": 3.2,
+        "advanceCount": 52,
+        "declineCount": 42
+      },
+      {
+        "code": "BK1145",
+        "name": "机器人执行器",
+        "pctChange": 1.32,
+        "mainNetBillion": 7.34,
+        "mainPct": 2.82,
+        "advanceCount": 25,
+        "declineCount": 15
+      },
+      {
+        "code": "BK1640",
+        "name": "价值股",
+        "pctChange": 0.3,
+        "mainNetBillion": 5.35,
+        "mainPct": 3.54,
+        "advanceCount": 63,
+        "declineCount": 33
+      },
+      {
+        "code": "BK1641",
+        "name": "红利股",
+        "pctChange": 0.04,
+        "mainNetBillion": 5.01,
+        "mainPct": 2.43,
+        "advanceCount": 53,
+        "declineCount": 42
+      },
+      {
+        "code": "BK1635",
+        "name": "长期破净",
+        "pctChange": -0.64,
+        "mainNetBillion": 4.88,
+        "mainPct": 2.63,
+        "advanceCount": 59,
+        "declineCount": 111
+      },
+      {
+        "code": "BK1723",
+        "name": "低市净率",
+        "pctChange": -0.64,
+        "mainNetBillion": 4.51,
+        "mainPct": 2.74,
+        "advanceCount": 45,
+        "declineCount": 138
+      },
+      {
+        "code": "BK1742",
+        "name": "控制权变更",
+        "pctChange": -1.19,
+        "mainNetBillion": 4.39,
+        "mainPct": 2.18,
+        "advanceCount": 42,
+        "declineCount": 138
+      },
+      {
+        "code": "BK0578",
+        "name": "稀土永磁",
+        "pctChange": 0.43,
+        "mainNetBillion": 3.65,
+        "mainPct": 2.85,
+        "advanceCount": 27,
+        "declineCount": 18
+      },
+      {
+        "code": "BK1636",
+        "name": "红利破净股",
+        "pctChange": 0.08,
+        "mainNetBillion": 3.48,
+        "mainPct": 2.88,
+        "advanceCount": 26,
+        "declineCount": 18
+      },
+      {
+        "code": "BK1653",
+        "name": "味蕾经济",
+        "pctChange": 0.38,
+        "mainNetBillion": 2.75,
+        "mainPct": 1.9,
+        "advanceCount": 50,
+        "declineCount": 38
+      }
+    ],
+    "source": "东方财富公开板块资金"
   },
   "note": "GitHub 公开 Feed 保存公开市场快照；公司查询会在应用运行时按代码在线补抓更新。"
 }
