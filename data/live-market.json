@@ -1,7 +1,7 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-12-24T16:34:35.937Z",
+  "fetchedAt": "2026-12-24T21:26:43.512Z",
   "asOfDate": "2026-12-24",
   "sourceStatus": {
     "399001": {
@@ -29,18 +29,24 @@
       "source": "东方财富 push2 clist 全市场公开行情",
       "coverage": {
         "total": 4946,
-        "rawRows": 1800,
-        "uniqueRows": 1800,
-        "usableRows": 1741,
-        "missingRows": 3205,
+        "rawRows": 1200,
+        "uniqueRows": 1200,
+        "usableRows": 1141,
+        "missingRows": 3805,
         "missingFieldRows": 59,
-        "coverageRatio": 0.352,
+        "coverageRatio": 0.2307,
         "pagination": {
           "pageSize": 200,
           "expectedPages": 25,
           "maxPages": 30,
-          "fetchedPages": 18,
+          "fetchedPages": 12,
           "pagesWithErrors": [
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
             14,
             19,
             21,
@@ -52,6 +58,30 @@
           "capped": false
         },
         "pageErrors": [
+          {
+            "page": 6,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 8,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 10,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 11,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 12,
+            "error": "Error: eastmoney HTTP 502"
+          },
+          {
+            "page": 13,
+            "error": "Error: eastmoney HTTP 502"
+          },
           {
             "page": 14,
             "error": "Error: eastmoney HTTP 502"
@@ -150,29 +180,35 @@
     }
   ],
   "market": {
-    "turnoverBillion": 4595.44,
-    "mainFundBillion": 312.06,
-    "risingCount": 1190,
-    "fallingCount": 486,
-    "limitUpCount": 76,
-    "limitDownCount": 1,
-    "rows": 1741,
+    "turnoverBillion": 3966.73,
+    "mainFundBillion": 292.24,
+    "risingCount": 813,
+    "fallingCount": 288,
+    "limitUpCount": 74,
+    "limitDownCount": 0,
+    "rows": 1141,
     "total": 4946,
     "complete": false,
     "coverage": {
       "total": 4946,
-      "rawRows": 1800,
-      "uniqueRows": 1800,
-      "usableRows": 1741,
-      "missingRows": 3205,
+      "rawRows": 1200,
+      "uniqueRows": 1200,
+      "usableRows": 1141,
+      "missingRows": 3805,
       "missingFieldRows": 59,
-      "coverageRatio": 0.352,
+      "coverageRatio": 0.2307,
       "pagination": {
         "pageSize": 200,
         "expectedPages": 25,
         "maxPages": 30,
-        "fetchedPages": 18,
+        "fetchedPages": 12,
         "pagesWithErrors": [
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
           14,
           19,
           21,
@@ -184,6 +220,30 @@
         "capped": false
       },
       "pageErrors": [
+        {
+          "page": 6,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 8,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 10,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 11,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 12,
+          "error": "Error: eastmoney HTTP 502"
+        },
+        {
+          "page": 13,
+          "error": "Error: eastmoney HTTP 502"
+        },
         {
           "page": 14,
           "error": "Error: eastmoney HTTP 502"
