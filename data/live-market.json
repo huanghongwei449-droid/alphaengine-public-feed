@@ -1,7 +1,7 @@
 {
   "schemaVersion": "alphaengine-public-market-live-v2",
   "publicSafe": true,
-  "fetchedAt": "2026-12-25T15:46:53.971Z",
+  "fetchedAt": "2026-12-25T20:55:04.297Z",
   "asOfDate": "2026-12-25",
   "sourceStatus": {
     "399001": {
@@ -29,28 +29,25 @@
       "source": "东方财富 push2 clist 全市场公开行情",
       "coverage": {
         "total": 4946,
-        "rawRows": 900,
-        "uniqueRows": 900,
-        "usableRows": 878,
-        "missingRows": 4068,
-        "missingFieldRows": 22,
-        "coverageRatio": 0.1775,
+        "rawRows": 1200,
+        "uniqueRows": 1200,
+        "usableRows": 1053,
+        "missingRows": 3893,
+        "missingFieldRows": 147,
+        "coverageRatio": 0.2129,
         "pagination": {
           "pageSize": 200,
           "expectedPages": 25,
           "maxPages": 30,
-          "fetchedPages": 9,
+          "fetchedPages": 12,
           "pagesWithErrors": [
-            8,
             9,
             10,
             11,
-            12,
             13,
             15,
-            16,
             17,
-            18,
+            19,
             20,
             21,
             22,
@@ -61,10 +58,6 @@
           "capped": false
         },
         "pageErrors": [
-          {
-            "page": 8,
-            "error": "Error: eastmoney HTTP 502"
-          },
           {
             "page": 9,
             "error": "Error: eastmoney HTTP 502"
@@ -78,10 +71,6 @@
             "error": "Error: eastmoney HTTP 502"
           },
           {
-            "page": 12,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
             "page": 13,
             "error": "Error: eastmoney HTTP 502"
           },
@@ -90,15 +79,11 @@
             "error": "Error: eastmoney HTTP 502"
           },
           {
-            "page": 16,
-            "error": "Error: eastmoney HTTP 502"
-          },
-          {
             "page": 17,
             "error": "Error: eastmoney HTTP 502"
           },
           {
-            "page": 18,
+            "page": 19,
             "error": "Error: eastmoney HTTP 502"
           },
           {
@@ -195,39 +180,36 @@
     }
   ],
   "market": {
-    "turnoverBillion": 2426.67,
-    "mainFundBillion": 164.33,
-    "risingCount": 315,
-    "fallingCount": 544,
-    "limitUpCount": 29,
-    "limitDownCount": 1,
-    "rows": 878,
+    "turnoverBillion": 2527.6,
+    "mainFundBillion": 167.02,
+    "risingCount": 337,
+    "fallingCount": 696,
+    "limitUpCount": 30,
+    "limitDownCount": 2,
+    "rows": 1053,
     "total": 4946,
     "complete": false,
     "coverage": {
       "total": 4946,
-      "rawRows": 900,
-      "uniqueRows": 900,
-      "usableRows": 878,
-      "missingRows": 4068,
-      "missingFieldRows": 22,
-      "coverageRatio": 0.1775,
+      "rawRows": 1200,
+      "uniqueRows": 1200,
+      "usableRows": 1053,
+      "missingRows": 3893,
+      "missingFieldRows": 147,
+      "coverageRatio": 0.2129,
       "pagination": {
         "pageSize": 200,
         "expectedPages": 25,
         "maxPages": 30,
-        "fetchedPages": 9,
+        "fetchedPages": 12,
         "pagesWithErrors": [
-          8,
           9,
           10,
           11,
-          12,
           13,
           15,
-          16,
           17,
-          18,
+          19,
           20,
           21,
           22,
@@ -238,10 +220,6 @@
         "capped": false
       },
       "pageErrors": [
-        {
-          "page": 8,
-          "error": "Error: eastmoney HTTP 502"
-        },
         {
           "page": 9,
           "error": "Error: eastmoney HTTP 502"
@@ -255,10 +233,6 @@
           "error": "Error: eastmoney HTTP 502"
         },
         {
-          "page": 12,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
           "page": 13,
           "error": "Error: eastmoney HTTP 502"
         },
@@ -267,15 +241,11 @@
           "error": "Error: eastmoney HTTP 502"
         },
         {
-          "page": 16,
-          "error": "Error: eastmoney HTTP 502"
-        },
-        {
           "page": 17,
           "error": "Error: eastmoney HTTP 502"
         },
         {
-          "page": 18,
+          "page": 19,
           "error": "Error: eastmoney HTTP 502"
         },
         {
